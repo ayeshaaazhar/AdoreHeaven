@@ -120,9 +120,9 @@ This project helped strengthen my understanding of:
 ##  Installation
 
 ```bash
-git clone https://github.com/your-username/adore-heaven.git
+git clone https://github.com/your-username/AdoreHeaven.git
 
-cd adore-heaven
+cd AdoreHeaven
 
 npm install
 
