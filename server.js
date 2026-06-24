@@ -33,6 +33,7 @@ app.use((req, res, next) => {
   if (method === "PUT" || method === "DELETE") req.method = method;
   next();
 });
+app.set("trust proxy", 1);
 
 // Sessions
 app.use(session({
@@ -545,6 +546,8 @@ app.use("/api/v1", apiRouter);
 
 // SERVER
 
-app.listen(3000, () => {
-  console.log("Server running on http://localhost:3000");
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
 });
