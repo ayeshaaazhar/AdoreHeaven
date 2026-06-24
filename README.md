@@ -80,31 +80,6 @@ A full-stack e-commerce web application inspired by the **Adore Heaven** jewelry
 
 ---
 
-##  Project Structure
-
-```
-├── public/
-│   ├── css/
-│   ├── js/
-│   ├── images/
-│   └── uploads/
-│
-├── models/
-├── routes/
-├── controllers/
-├── middleware/
-├── views/
-│   ├── partials/
-│   ├── admin/
-│   └── user/
-│
-├── config/
-├── app.js
-├── package.json
-└── README.md
-```
-
----
 
 ##  Key Functionalities
 
@@ -119,18 +94,6 @@ A full-stack e-commerce web application inspired by the **Adore Heaven** jewelry
 * Session management
 * JWT-based REST API
 * Role-based authorization
-
----
-
-##  Screenshots
-
-Add screenshots of:
-
-* Landing Page
-* Products Page
-* Admin Dashboard
-* Login Page
-* Mobile Responsive View
 
 ---
 
